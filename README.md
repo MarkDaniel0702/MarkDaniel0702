@@ -35,6 +35,23 @@ I'm exploring NLP and named entity recognition, programming language design and 
 
 ## Featured projects
 
+<a href="https://prometheus-journal.onrender.com/">
+  <picture>
+    <source media="(max-width: 1279px)" srcset="assets/prometheus.png" width="100%">
+    <img align="left" width="44%" src="assets/prometheus.png" alt="Prometheus, cloak flying, runs in with a burning torch. Its light falls on the tablet of a man who sits writing.">
+  </picture>
+</a>
+
+### [Prometheus Futures Journal](https://prometheus-journal.onrender.com/)
+
+*Prometheus brings mortals fire to write by.*
+
+A trading journal for setups, screenshots and state of mind.
+
+<a href="https://prometheus-journal.onrender.com/"><img src="assets/badges/prometheus.svg" alt="Open the Prometheus Futures Journal website"></a>
+
+<br clear="all">
+
 <a href="https://github.com/MarkDaniel0702/EvacuTrack-A-Web-Based-Evacuation-Shelter-Management-System-for-Disaster">
   <picture>
     <source media="(max-width: 1279px)" srcset="assets/evacutrack.png" width="100%">
