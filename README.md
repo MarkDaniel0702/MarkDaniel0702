@@ -35,14 +35,15 @@ I'm exploring NLP and named entity recognition, programming language design and 
 
 ## Featured projects
 
-<a href="https://prometheus-journal.onrender.com/">
-  <picture>
-    <source media="(max-width: 1279px)" srcset="assets/prometheus.png" width="100%">
-    <img align="left" width="44%" src="assets/prometheus.png" alt="Prometheus, cloak flying, runs in with a burning torch. Its light falls on the tablet of a man who sits writing.">
-  </picture>
-</a>
-
-### [Prometheus Futures Journal](https://prometheus-journal.onrender.com/)
+<h3>
+  <a href="https://prometheus-journal.onrender.com/">
+    <picture>
+      <source media="(max-width: 1279px)" srcset="assets/prometheus.png" width="100%">
+      <img align="left" width="44%" src="assets/prometheus.png" alt="Prometheus, cloak flying, runs in with a burning torch. Its light falls on the tablet of a man who sits writing.">
+    </picture>
+    Prometheus Futures Journal
+  </a>
+</h3>
 
 *Prometheus brings mortals fire to write by.*
 
@@ -52,14 +53,15 @@ A trading journal for setups, screenshots and state of mind.
 
 <br clear="all">
 
-<a href="https://github.com/MarkDaniel0702/EvacuTrack-A-Web-Based-Evacuation-Shelter-Management-System-for-Disaster">
-  <picture>
-    <source media="(max-width: 1279px)" srcset="assets/evacutrack.png" width="100%">
-    <img align="left" width="44%" src="assets/evacutrack.png" alt="Athena holds her shield over a mother and child as golden rain falls from a storm cloud.">
-  </picture>
-</a>
-
-### [EvacuTrack](https://github.com/MarkDaniel0702/EvacuTrack-A-Web-Based-Evacuation-Shelter-Management-System-for-Disaster)
+<h3>
+  <a href="https://github.com/MarkDaniel0702/EvacuTrack-A-Web-Based-Evacuation-Shelter-Management-System-for-Disaster">
+    <picture>
+      <source media="(max-width: 1279px)" srcset="assets/evacutrack.png" width="100%">
+      <img align="left" width="44%" src="assets/evacutrack.png" alt="Athena holds her shield over a mother and child as golden rain falls from a storm cloud.">
+    </picture>
+    EvacuTrack
+  </a>
+</h3>
 
 *Athena shelters a family from the storm.*
 
@@ -67,14 +69,15 @@ A web-based evacuation shelter system for disasters. It handles alerts, evacuati
 
 <br clear="all">
 
-<a href="https://github.com/MarkDaniel0702/PARTY-PILOT">
-  <picture>
-    <source media="(max-width: 1279px)" srcset="assets/party-pilot.png" width="100%">
-    <img align="left" width="44%" src="assets/party-pilot.png" alt="Achilles and Ajax, in patterned cloaks with spears on their shoulders, lean over a board game.">
-  </picture>
-</a>
-
-### [PARTY-PILOT](https://github.com/MarkDaniel0702/PARTY-PILOT)
+<h3>
+  <a href="https://github.com/MarkDaniel0702/PARTY-PILOT">
+    <picture>
+      <source media="(max-width: 1279px)" srcset="assets/party-pilot.png" width="100%">
+      <img align="left" width="44%" src="assets/party-pilot.png" alt="Achilles and Ajax, in patterned cloaks with spears on their shoulders, lean over a board game.">
+    </picture>
+    PARTY-PILOT
+  </a>
+</h3>
 
 *Achilles and Ajax, mid-game, after the vase by Exekias.*
 
@@ -82,14 +85,15 @@ Twenty-one party games in the browser. Turns, timers and scoring run themselves,
 
 <br clear="all">
 
-<a href="https://github.com/MarkDaniel0702/MIRC-2026-Interactive-Intramuros-Food-Map-Guide">
-  <picture>
-    <source media="(max-width: 1279px)" srcset="assets/intramuros.png" width="100%">
-    <img align="left" width="44%" src="assets/intramuros.png" alt="Hermes, in a winged hat and sandals, points toward the arched gate of a walled city.">
-  </picture>
-</a>
-
-### [Intramuros Guide](https://github.com/MarkDaniel0702/MIRC-2026-Interactive-Intramuros-Food-Map-Guide)
+<h3>
+  <a href="https://github.com/MarkDaniel0702/MIRC-2026-Interactive-Intramuros-Food-Map-Guide">
+    <picture>
+      <source media="(max-width: 1279px)" srcset="assets/intramuros.png" width="100%">
+      <img align="left" width="44%" src="assets/intramuros.png" alt="Hermes, in a winged hat and sandals, points toward the arched gate of a walled city.">
+    </picture>
+    Intramuros Guide
+  </a>
+</h3>
 
 *Hermes, guide of travelers, points the way through the walls.*
 
@@ -97,14 +101,15 @@ An interactive map of Manila's walled city for researchers visiting MIRC 2026: 6
 
 <br clear="all">
 
-<a href="https://github.com/MarkDaniel0702/Staging_Caramel">
-  <picture>
-    <source media="(max-width: 1279px)" srcset="assets/caramel.png" width="100%">
-    <img align="left" width="44%" src="assets/caramel.png" alt="Circe pours a golden potion from a jug into a steaming cauldron.">
-  </picture>
-</a>
-
-### [Caramel](https://github.com/MarkDaniel0702/Staging_Caramel)
+<h3>
+  <a href="https://github.com/MarkDaniel0702/Staging_Caramel">
+    <picture>
+      <source media="(max-width: 1279px)" srcset="assets/caramel.png" width="100%">
+      <img align="left" width="44%" src="assets/caramel.png" alt="Circe pours a golden potion from a jug into a steaming cauldron.">
+    </picture>
+    Caramel
+  </a>
+</h3>
 
 *Circe mixes a brew of her own recipe.*
 
@@ -112,14 +117,15 @@ A strongly typed programming language themed on coffee and desserts, with its ow
 
 <br clear="all">
 
-<a href="https://github.com/angelcms31/SMA-Dental-Image-Analysis-System">
-  <picture>
-    <source media="(max-width: 1279px)" srcset="assets/dental.png" width="100%">
-    <img align="left" width="44%" src="assets/dental.png" alt="Asclepius, holding his serpent staff, examines the teeth of a seated patient.">
-  </picture>
-</a>
-
-### [SMA Dental Image Analysis](https://github.com/angelcms31/SMA-Dental-Image-Analysis-System)
+<h3>
+  <a href="https://github.com/angelcms31/SMA-Dental-Image-Analysis-System">
+    <picture>
+      <source media="(max-width: 1279px)" srcset="assets/dental.png" width="100%">
+      <img align="left" width="44%" src="assets/dental.png" alt="Asclepius, holding his serpent staff, examines the teeth of a seated patient.">
+    </picture>
+    SMA Dental Image Analysis
+  </a>
+</h3>
 
 *Asclepius, god of medicine, checks a tooth.*
 
@@ -127,14 +133,15 @@ Segments dental X-rays with an enhanced Slime Mould Algorithm. A collaborative r
 
 <br clear="all">
 
-<a href="https://github.com/MarkDaniel0702/SAP-1">
-  <picture>
-    <source media="(max-width: 1279px)" srcset="assets/sap-1.png" width="100%">
-    <img align="left" width="44%" src="assets/sap-1.png" alt="Hephaestus kneels with hammer and tongs to build Talos, a bronze giant with gears at his joints.">
-  </picture>
-</a>
-
-### [SAP-1](https://github.com/MarkDaniel0702/SAP-1)
+<h3>
+  <a href="https://github.com/MarkDaniel0702/SAP-1">
+    <picture>
+      <source media="(max-width: 1279px)" srcset="assets/sap-1.png" width="100%">
+      <img align="left" width="44%" src="assets/sap-1.png" alt="Hephaestus kneels with hammer and tongs to build Talos, a bronze giant with gears at his joints.">
+    </picture>
+    SAP-1
+  </a>
+</h3>
 
 *Hephaestus assembles Talos, the bronze automaton.*
 
