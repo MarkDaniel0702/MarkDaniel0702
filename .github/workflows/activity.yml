@@ -18,3 +18,5 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           MAX_LINES: 7
+          COMMIT_NAME: Mark Daniel Apelledo
+          COMMIT_EMAIL: 143227815+MarkDaniel0702@users.noreply.github.com
