@@ -1,108 +1,183 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/gods-vs-titans-still.png">
+  <img src="assets/gods-vs-titans.gif" width="100%" alt="The name Mark Daniel Apelledo carved on the beam of a Greek temple. Between its columns, in black-figure style, Zeus and Poseidon strike the Titans Kronos and Atlas with lightning.">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mark+Daniel+Apelledo+%F0%9F%91%8B;CS+Student+%40+PLM+%7C+Full-Stack+Developer;Flask+%E2%80%A2+React+%E2%80%A2+Python+%E2%80%A2+Assembly" alt="Typing intro" />
-
-<p>
-  <a href="https://www.linkedin.com/in/mark-daniel-apelledo-745119146"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.facebook.com/markdaniel.apelledo.188"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="https://www.instagram.com/daniel_apelledo"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=MarkDaniel0702&style=for-the-badge&color=58A6FF&label=Profile+Views" />
+<p align="center">
+  I'm Mark Daniel Apelledo, a Computer Science student in Manila.<br>
+  I build web apps, browser games and, with a team, a programming language.
 </p>
 
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mark-daniel-apelledo-745119146"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/markdaniel.apelledo.188"><img src="assets/badges/facebook.svg" alt="Facebook"></a>
+  <a href="https://www.instagram.com/daniel_apelledo"><img src="assets/badges/instagram.svg" alt="Instagram"></a>
+</p>
 
-## 👨‍💻 About Me
+## About me
 
-- 🎓 **BS Computer Science** student at **Pamantasan ng Lungsod ng Maynila** — Metro Manila, Philippines 🇵🇭
-- 🧾 TESDA **NC II – Computer Systems Servicing** holder (hardware, maintenance, networking)
-- 🛠️ I build full-stack web apps — most recently a disaster **evacuation shelter management system** with Flask + React
-- 🎮 I like making games, from **browser party games** to an **arcade game written in Assembly**
-- 🧠 Currently exploring **NLP / NER**, **programming language design**, and computer architecture (**SAP-1**)
-- 🤝 Open to collaborations on web apps, games, and student projects
+<picture>
+  <source media="(max-width: 1279px)" srcset="assets/palamedes.png" width="100%">
+  <img align="left" width="44%" src="assets/palamedes.png" alt="Palamedes, wearing a laurel wreath, writes on a folding tablet beside a lyre and a tall amphora.">
+</picture>
 
-## 🧰 Tech Stack
+*Palamedes at his tablet. Myth credits him with inventing letters, numbers and dice.*
+
+I'm a 5th-year irregular Computer Science student at Pamantasan ng Lungsod ng Maynila (PLM), one semester away from graduation.
+
+Since August 2026 I've been a Student Assistant at the PLM University Research Center. I also have a part-time job at The Peak Condominium and occasionally take on side hustles.
+
+<br clear="all">
+
+I'm exploring NLP and named entity recognition, programming language design and computer architecture, and I'm open to collaborating on web apps, games and student projects.
+
+<img src="assets/border-key.svg" width="100%" alt="Greek key border">
+
+## Featured projects
+
+<a href="https://github.com/MarkDaniel0702/EvacuTrack-A-Web-Based-Evacuation-Shelter-Management-System-for-Disaster">
+  <picture>
+    <source media="(max-width: 1279px)" srcset="assets/evacutrack.png" width="100%">
+    <img align="left" width="44%" src="assets/evacutrack.png" alt="Athena holds her shield over a mother and child as golden rain falls from a storm cloud.">
+  </picture>
+</a>
+
+### [EvacuTrack](https://github.com/MarkDaniel0702/EvacuTrack-A-Web-Based-Evacuation-Shelter-Management-System-for-Disaster)
+
+*Athena shelters a family from the storm.*
+
+A web-based evacuation shelter system for disasters. It handles alerts, evacuation centers, residents and reports.<br>Built with React, Flask and Supabase. [Live demo](https://evacuation-management-system.vercel.app/login)
+
+<br clear="all">
+
+<a href="https://github.com/MarkDaniel0702/PARTY-PILOT">
+  <picture>
+    <source media="(max-width: 1279px)" srcset="assets/party-pilot.png" width="100%">
+    <img align="left" width="44%" src="assets/party-pilot.png" alt="Achilles and Ajax, in patterned cloaks with spears on their shoulders, lean over a board game.">
+  </picture>
+</a>
+
+### [PARTY-PILOT](https://github.com/MarkDaniel0702/PARTY-PILOT)
+
+*Achilles and Ajax, mid-game, after the vase by Exekias.*
+
+Twenty-one party games in the browser. Turns, timers and scoring run themselves, so nobody has to host.<br>Built with React and Vite. [Play it](https://markdaniel0702.github.io/PARTY-PILOT/)
+
+<br clear="all">
+
+<a href="https://github.com/MarkDaniel0702/MIRC-2026-Interactive-Intramuros-Food-Map-Guide">
+  <picture>
+    <source media="(max-width: 1279px)" srcset="assets/intramuros.png" width="100%">
+    <img align="left" width="44%" src="assets/intramuros.png" alt="Hermes, in a winged hat and sandals, points toward the arched gate of a walled city.">
+  </picture>
+</a>
+
+### [Intramuros Guide](https://github.com/MarkDaniel0702/MIRC-2026-Interactive-Intramuros-Food-Map-Guide)
+
+*Hermes, guide of travelers, points the way through the walls.*
+
+An interactive map of Manila's walled city for researchers visiting MIRC 2026: 67 places to eat, 21 heritage sights, walking directions, and Dan, an AI assistant that knows the congress program.<br>Built with JavaScript and TypeScript. [Open the map](https://mirc2026interactivemap.me/)
+
+<br clear="all">
+
+<a href="https://github.com/MarkDaniel0702/Staging_Caramel">
+  <picture>
+    <source media="(max-width: 1279px)" srcset="assets/caramel.png" width="100%">
+    <img align="left" width="44%" src="assets/caramel.png" alt="Circe pours a golden potion from a jug into a steaming cauldron.">
+  </picture>
+</a>
+
+### [Caramel](https://github.com/MarkDaniel0702/Staging_Caramel)
+
+*Circe mixes a brew of her own recipe.*
+
+A strongly typed programming language themed on coffee and desserts, with its own lexer, parser, semantic analyzer, compiler and browser IDE. A team project.<br>Built with Python, Flask, React and Monaco.
+
+<br clear="all">
+
+<a href="https://github.com/angelcms31/SMA-Dental-Image-Analysis-System">
+  <picture>
+    <source media="(max-width: 1279px)" srcset="assets/dental.png" width="100%">
+    <img align="left" width="44%" src="assets/dental.png" alt="Asclepius, holding his serpent staff, examines the teeth of a seated patient.">
+  </picture>
+</a>
+
+### [SMA Dental Image Analysis](https://github.com/angelcms31/SMA-Dental-Image-Analysis-System)
+
+*Asclepius, god of medicine, checks a tooth.*
+
+Segments dental X-rays with an enhanced Slime Mould Algorithm. A collaborative research prototype for academic use, not for diagnosis.<br>Built with Python.
+
+<br clear="all">
+
+<a href="https://github.com/MarkDaniel0702/SAP-1">
+  <picture>
+    <source media="(max-width: 1279px)" srcset="assets/sap-1.png" width="100%">
+    <img align="left" width="44%" src="assets/sap-1.png" alt="Hephaestus kneels with hammer and tongs to build Talos, a bronze giant with gears at his joints.">
+  </picture>
+</a>
+
+### [SAP-1](https://github.com/MarkDaniel0702/SAP-1)
+
+*Hephaestus assembles Talos, the bronze automaton.*
+
+Documentation and presentations for the SAP-1 ("Simple As Possible") computer that my classmates and I built for our architecture and organization course.
+
+<br clear="all">
+
+<img src="assets/border-key.svg" width="100%" alt="Greek key border">
+
+## Tech stack
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Assembly](https://img.shields.io/badge/Assembly-654FF0?style=flat-square&logo=assemblyscript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+<img src="assets/badges/python.svg" alt="Python"> <img src="assets/badges/javascript.svg" alt="JavaScript"> <img src="assets/badges/html5.svg" alt="HTML5"> <img src="assets/badges/css3.svg" alt="CSS3"> <img src="assets/badges/c.svg" alt="C"> <img src="assets/badges/assembly.svg" alt="Assembly"> <img src="assets/badges/sql.svg" alt="SQL">
 
-**Frameworks & Libraries**
+**Frameworks and libraries**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+<img src="assets/badges/react.svg" alt="React"> <img src="assets/badges/flask.svg" alt="Flask"> <img src="assets/badges/nodejs.svg" alt="Node.js">
 
-**Tools & Platforms**
+**Tools and platforms**
 
-![Computer Hardware](https://img.shields.io/badge/Computer_Hardware-555555?style=flat-square&logo=intel&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-005073?style=flat-square&logo=cisco&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+<img src="assets/badges/hardware.svg" alt="Computer hardware"> <img src="assets/badges/networking.svg" alt="Networking"> <img src="assets/badges/git.svg" alt="Git"> <img src="assets/badges/github.svg" alt="GitHub"> <img src="assets/badges/vscode.svg" alt="VS Code"> <img src="assets/badges/supabase.svg" alt="Supabase"> <img src="assets/badges/figma.svg" alt="Figma"> <img src="assets/badges/powerbi.svg" alt="Power BI"> <img src="assets/badges/huggingface.svg" alt="Hugging Face">
 
-## 🎓 Education
+<br>
 
-| School | Program | Years |
-|---|---|---|
-| 🏛️ **Pamantasan ng Lungsod ng Maynila** | BS Computer Science | 2023 – 2028 |
-| 🇩🇪 **Goethe-Institut Philippinen** | German Language | 2023 |
-| 🖧 **Maranatha Christian Academy of Manila** | SHS – Computer Systems Networking & Telecommunications | 2020 – 2022 |
-| 🏫 **Lakan Dula High School** | Junior High School | 2016 – 2020 |
+<img src="assets/border-laurel.svg" width="100%" alt="Laurel border with a lyre">
 
-## 📜 Certifications
+## Certifications
 
-- 🛠️ **National Certificate II – Computer Systems Servicing** (TESDA)
-- 🤖 **Introduction to AI**
-- ✍️ **Discover the Art of Prompting**
-- 🧭 **Use AI Responsibly**
-- 🚀 **Stay Ahead of the AI Curve**
+**TESDA**
 
-## 🌐 Languages Spoken
+- Computer Security Incident Handling Level 1, August 2026 (valid until August 2031)
+- National Certificate II in Computer Systems Servicing, December 2025 (valid until December 2030)
 
-![English](https://img.shields.io/badge/English-Professional-2ea44f?style=flat-square)
-![German](https://img.shields.io/badge/Deutsch-Limited_Working-FFCC00?style=flat-square)
-![Japanese](https://img.shields.io/badge/日本語-Elementary-BC002D?style=flat-square)
+**Google**
 
-## 🚀 Featured Projects
+- [Google AI Essentials Specialization](https://www.coursera.org/account/accomplishments/specialization/RYHQTE2HO432), September 2026
+- [Stay Ahead of the AI Curve](https://www.coursera.org/account/accomplishments/records/ND8L0LWD4T7G), September 2026
+- [Use AI Responsibly](https://www.coursera.org/account/accomplishments/records/Y7MXFVG0FZMR), September 2026
+- [Discover the Art of Prompting](https://www.coursera.org/account/accomplishments/records/PY0SYWWHHSHV), September 2026
+- [Maximize Productivity With AI Tools](https://www.coursera.org/account/accomplishments/records/V649KK2T1UXP), August 2026
+- [Introduction to AI](https://www.coursera.org/account/accomplishments/records/16KVPVNFHAAG), August 2026
 
-| Project | Description | Stack |
-|---|---|---|
-| 🏠 [**EvacuTrack**](https://github.com/MarkDaniel0702/EvacuTrack-A-Web-Based-Evacuation-Shelter-Management-System-for-Disaster) | Full-stack evacuation management system for disaster alerts, evacuation centers, residents, and reports | Flask · React · JavaScript |
-| 🎉 [**PARTY-PILOT**](https://github.com/MarkDaniel0702/PARTY-PILOT) | Browser-based party games — turns, timers, and scoring run themselves, no host needed | JavaScript |
-| 🗺️ [**Intramuros Food Map**](https://github.com/MarkDaniel0702/MIRC-2026-Interactive-Intramuros-Food-Map-Guide) | Interactive food map guide of Intramuros (MIRC 2026) | JavaScript |
-| 🍮 [**Caramel**](https://github.com/MarkDaniel0702/Staging_Caramel) | Staging repo for the Caramel programming language | Python |
-| 🦷 [**SMA Dental Image Analysis**](https://github.com/angelcms31/SMA-Dental-Image-Analysis-System) | Dental image analysis system (collaboration) | Python |
-| 🕹️ [**BlockBuster**](https://github.com/MarkDaniel0702/ASSEMBLY-LANGUAGE-GAME-BLOCKBUSTER) | Arcade game written in Assembly language | Assembly |
-| 🔌 [**SAP-1**](https://github.com/MarkDaniel0702/SAP-1) | Documentation and presentations for the SAP-1 computer project | Hardware |
+## Education and languages
 
-## 📊 GitHub Stats
+- **Pamantasan ng Lungsod ng Maynila**, BS Computer Science, 2023 – present
+- **Goethe-Institut Philippinen**, German language, 2023
+- **Maranatha Christian Academy of Manila**, senior high school, Computer Systems Networking & Telecommunications, 2020 – 2022
+- **Lakan Dula High School**, junior high school, 2016 – 2020
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MarkDaniel0702&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarkDaniel0702&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=MarkDaniel0702&theme=tokyonight&hide_border=true" />
-  <br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MarkDaniel0702&theme=tokyo-night&hide_border=true&area=true" />
-</div>
+I speak English (professional), German (limited working) and Japanese (elementary).
 
-## ⚡ Recent Activity
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MarkDaniel0702&background=17131C&border=D9A45B&stroke=D9A45B&ring=D9822B&fire=D9822B&currStreakNum=D9A45B&currStreakLabel=D9822B&sideNums=D9A45B&sideLabels=D9822B&dates=D9A45B" alt="GitHub streak card: total contributions, current streak and longest streak"><br>
+  <img src="https://komarev.com/ghpvc/?username=MarkDaniel0702&style=flat-square&color=D9822B&label=Profile+views" alt="Profile view counter">
+</p>
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:58A6FF&height=100&section=footer" />
-
-</div>
+<img src="assets/ship.png" width="100%" alt="A Greek ship with an eye painted on its prow sails over curling waves, with three dolphins leaping alongside.">
